@@ -81,7 +81,7 @@ While this project does not currently play Bagchal, the same idea of representin
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Qiskit** → Quantum circuit design
 - **Qiskit Aer** → Simulation
@@ -90,7 +90,7 @@ While this project does not currently play Bagchal, the same idea of representin
 
 ---
 
-## ▶️ How to Run
+##  How to Run
 
 ```bash
 pip install qiskit qiskit-aer matplotlib
